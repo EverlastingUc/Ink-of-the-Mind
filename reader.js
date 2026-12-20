@@ -9,7 +9,8 @@
     "07": { title: "How We Think", file: "chapters/07-how-we-think.md" },
     "08": { title: "Hypoliskic Thinking 2", file: "chapters/08-hypoliskic-thinking-2.md" },
     "09": { title: "Hypoliskic Thinking 3", file: "chapters/09-hypoliskic-thinking-3.md" },
-    "10": { title: "Mastery of Hypoliskic Thinking", file: "chapters/10-mastery-of-hypoliskic-thinking.md" }
+    "10": { title: "Mastery of Hypoliskic Thinking", file: "chapters/10-mastery-of-hypoliskic-thinking.md" },
+    "11": { title: "Remember Coefficient", file: "chapters/11-remember-coefficient.md" }
   };
 
   const target = document.getElementById("chapter");

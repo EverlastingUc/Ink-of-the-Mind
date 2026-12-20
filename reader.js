@@ -11,6 +11,7 @@
     "09": { title: "Hypoliskic Thinking 3", file: "chapters/09-hypoliskic-thinking-3.md" },
     "10": { title: "Mastery of Hypoliskic Thinking", file: "chapters/10-mastery-of-hypoliskic-thinking.md" },
     "11": { title: "Remember Coefficient", file: "chapters/11-remember-coefficient.md" },
+"12": { title: "Mass Situational Manipulation", file: "chapters/12-mass-situational-manipulation.md" },
     "13": { title: "Trivallian", file: "chapters/13-trivallian.md" }
   };
 

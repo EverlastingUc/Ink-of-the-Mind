@@ -18,6 +18,7 @@
 | 08 | [Hypoliskic Thinking 2](chapters/08-hypoliskic-thinking-2.md) | Short draft |
 | 09 | [Hypoliskic Thinking 3](chapters/09-hypoliskic-thinking-3.md) | Short draft |
 | 10 | [Mastery of Hypoliskic Thinking](chapters/10-mastery-of-hypoliskic-thinking.md) | Short draft |
+| 11 | [Remember Coefficient](chapters/11-remember-coefficient.md) | Draft |
 
 ## Core idea
 
@@ -53,13 +54,10 @@ Open the [Ink of the Mind website](./index.html). When GitHub Pages is enabled f
     ├── 07-how-we-think.md
     ├── 08-hypoliskic-thinking-2.md
     ├── 09-hypoliskic-thinking-3.md
-    └── 10-mastery-of-hypoliskic-thinking.md
+    ├── 10-mastery-of-hypoliskic-thinking.md
+    └── 11-remember-coefficient.md
 ```
 
 ## Writing standard
 
 Each chapter is planned as **15 pages total**, including a **five-page story** that demonstrates the chapter's ideas through a narrative. Page labels are editorial structure, not fixed print pagination. The manuscript should be treated as a draft until the chapter length, story depth, factual claims and final page layout have been reviewed.
-
-## Current status
-
-All ten chapter files and the online reader are present. Chapters 01 and 02 are the most developed drafts; Chapters 03–10 still need substantial expansion to meet the intended depth and story length. The manuscript remains open to editing, fact-checking and expansion.

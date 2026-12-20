@@ -19,7 +19,9 @@
 | 09 | [Hypoliskic Thinking 3](chapters/09-hypoliskic-thinking-3.md) | Short draft |
 | 10 | [Mastery of Hypoliskic Thinking](chapters/10-mastery-of-hypoliskic-thinking.md) | Short draft |
 | 11 | [Remember Coefficient](chapters/11-remember-coefficient.md) | Draft |
+| 12 | [Mass Situational Manipulation](chapters/12-mass-situational-manipulation.md) | Draft |
 | 13 | [Trivallian](chapters/13-trivallian.md) | Draft |
+
 ## Core idea
 
 The book moves from everyday human behaviour towards deeper examination of thought itself. Its final chapters develop **Hypoliskic Thinking**, an original framework proposed in this book with three stages:
@@ -55,7 +57,8 @@ Open the [Ink of the Mind website](./index.html). When GitHub Pages is enabled f
     ├── 08-hypoliskic-thinking-2.md
     ├── 09-hypoliskic-thinking-3.md
     ├── 10-mastery-of-hypoliskic-thinking.md
-    └── 11-remember-coefficient.md
+    ├── 11-remember-coefficient.md
+    ├── 12-mass-situational-manipulation.md
     └── 13-trivallian.md
 ```
 
